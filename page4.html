@@ -48,22 +48,33 @@
   .step-2 { margin-left: 555px; }
  
 </style>
+<style>
+.gallery-instruction { margin-left:33px; display:inline-block; margin-bottom:36px; }
+.gallery-nav { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; font-size:1rem; margin:20px auto 8px; color:#fbdef9; }
+.gallery-nav a { color:inherit; text-decoration:none; }
+.gallery-nav a:hover { color:#d6b8cc; }
+.artwork-preview { display:block; flex:none; }
+.artwork-title { font-weight:normal; color:inherit; text-decoration:none; }
+.artwork-preview:focus-visible,.artwork-title:focus-visible { outline:2px solid #fbdef9; }
+
+</style>
 <br/>
     
     <p1>
     <img src='header.jpg' class="centre-me" 
-    style="width:75px;height:75px;"> <br/>
+    style="width:75px;height:75px;">
+    <nav class="gallery-nav" aria-label="main navigation"><a href="index.html">home</a><a href="page4.html">artwork</a><a href="page3.html">audio visual</a><a href="page2.html">about</a></nav>
     <br/>
     <p1 style="color:#fbdef9;">
       
       
-<br/><br/><br/><br/>
+<br/><br/><br/><span class="gallery-instruction">select a work to view in full resolution.</span><br/>
         
         <div class="image-text-row">
-<img src='deathtoll.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+<a class="artwork-preview" href="artwork-deathtoll.html"><img src='gallery-thumb-deathtoll.webp' class="step-1" alt="death toll" decoding="async" 
+  style="width:350px;height:450px;"></a>
              <div class="text-content">
-      death toll
+      <a class="artwork-title" href="artwork-deathtoll.html">death toll</a>
                <br/><br/><br/>
                blood <br/>
                on <br/>
@@ -83,10 +94,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='facecards.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-facecards.html"><img src='gallery-thumb-facecards.webp' class="step-1" alt="untitled" decoding="async" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      untitled
+      <a class="artwork-title" href="artwork-facecards.html">untitled</a>
            <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -105,10 +116,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='masquesnotfaces.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-masquesnotfaces.html"><img src='gallery-thumb-masquesnotfaces.webp' class="step-1" alt="masques not faces" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      masques not faces
+      <a class="artwork-title" href="artwork-masquesnotfaces.html">masques not faces</a>
           <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -127,10 +138,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='nosebleed.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-nosebleed.html"><img src='gallery-thumb-nosebleed.webp' class="step-1" alt="nosebleed" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      nosebleed
+      <a class="artwork-title" href="artwork-nosebleed.html">nosebleed</a>
           <br/><br/><br/>
                blood, black and white ink <br/>
                on <br/>
@@ -149,10 +160,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='trauma.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-trauma.html"><img src='gallery-thumb-trauma.webp' class="step-1" alt="trauma [sold]" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      trauma [sold]
+      <a class="artwork-title" href="artwork-trauma.html">trauma [sold]</a>
       <br/> 
       £300 
           <br/><br/><br/>
@@ -167,10 +178,10 @@
           
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='katarakta.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-katarakta.html"><img src='gallery-thumb-katarakta.webp' class="step-1" alt="katarakta" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      katarakta
+      <a class="artwork-title" href="artwork-katarakta.html">katarakta</a>
           <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -188,10 +199,10 @@
       
       <br/><br/><br/>
        <div class="image-text-row">
-      <img src='frame.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-frame.html"><img src='gallery-thumb-frame.webp' class="step-1" alt="untitled" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
          <div class="text-content">
-      untitled
+      <a class="artwork-title" href="artwork-frame.html">untitled</a>
            <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -209,10 +220,10 @@
       
       <br/><br/><br/>
         <div class="image-text-row">
-      <img src='irradiation.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-irradiation.html"><img src='gallery-thumb-irradiation.webp' class="step-1" alt="mirror" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
           <div class="text-content">
-      mirror
+      <a class="artwork-title" href="artwork-irradiation.html">mirror</a>
             <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -230,10 +241,10 @@
           
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='stainedglasswindows.JPG' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-stainedglasswindows.html"><img src='gallery-thumb-stainedglasswindows.webp' class="step-1" alt="stained glass windows" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      stained glass windows
+      <a class="artwork-title" href="artwork-stainedglasswindows.html">stained glass windows</a>
           <br/><br/><br/>
                blood, macerated flowers and black ink <br/>
                on <br/>
@@ -251,10 +262,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='reflection.jpg' class="step-1"
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-reflection.html"><img src='gallery-thumb-reflection.webp' class="step-1" alt="untitled" decoding="async" loading="lazy"
+  style="width:350px;height:450px;"></a>
          <div class="text-content">
-      untitled
+      <a class="artwork-title" href="artwork-reflection.html">untitled</a>
            <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -272,10 +283,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='thesearemyeyes.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-thesearemyeyes.html"><img src='gallery-thumb-thesearemyeyes.webp' class="step-1" alt="these are my eyes" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
           <div class="text-content">
-      these are my eyes
+      <a class="artwork-title" href="artwork-thesearemyeyes.html">these are my eyes</a>
             <br/><br/><br/>
                blood <br/>
                on <br/>
@@ -294,10 +305,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='reflections.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-reflections.html"><img src='gallery-thumb-reflections.webp' class="step-1" alt="untitled" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
          <div class="text-content">
-      untitled
+      <a class="artwork-title" href="artwork-reflections.html">untitled</a>
            <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -315,10 +326,10 @@
           
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='paralysis.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-paralysis.html"><img src='gallery-thumb-paralysis.webp' class="step-1" alt="untitled" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      untitled
+      <a class="artwork-title" href="artwork-paralysis.html">untitled</a>
           <br/><br/><br/>
                blood, black and white ink <br/>
                on <br/>
@@ -336,10 +347,10 @@
       
       <br/><br/><br/>
         <div class="image-text-row">
-      <img src='subconciousfaces.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-subconciousfaces.html"><img src='gallery-thumb-subconciousfaces.webp' class="step-1" alt="untitled" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
           <div class="text-content">
-      untitled
+      <a class="artwork-title" href="artwork-subconciousfaces.html">untitled</a>
             <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -358,10 +369,10 @@
       
       <br/><br/><br/>
         <div class="image-text-row">
-      <img src='guardianspirit.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-guardianspirit.html"><img src='gallery-thumb-guardianspirit.webp' class="step-1" alt="guardian spirit" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
            <div class="text-content">
-      guardian spirit
+      <a class="artwork-title" href="artwork-guardianspirit.html">guardian spirit</a>
              <br/><br/><br/>
                blood and white ink <br/>
                on <br/>
@@ -379,10 +390,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='hermit.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-hermit.html"><img src='gallery-thumb-hermit.webp' class="step-1" alt="hermit" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
          <div class="text-content">
-      hermit
+      <a class="artwork-title" href="artwork-hermit.html">hermit</a>
            <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -400,10 +411,10 @@
       
       <br/><br/><br/>
       <div class="image-text-row">
-      <img src='magician.jpg' class="step-1" 
-  style="width:350px;height:450px;">
+      <a class="artwork-preview" href="artwork-magician.html"><img src='gallery-thumb-magician.webp' class="step-1" alt="magician" decoding="async" loading="lazy" 
+  style="width:350px;height:450px;"></a>
         <div class="text-content">
-      magician
+      <a class="artwork-title" href="artwork-magician.html">magician</a>
           <br/><br/><br/>
                blood and black ink <br/>
                on <br/>
@@ -428,16 +439,5 @@
 
     <br/><br/><br/>
 
-    <nav>
-      <button2 style="color:#fbdef9;margin-bottom:20px;"class="centre-nav"
-      onclick="location.href='index.html'">home</button2>
-      <button2 style="color:#fbdef9;margin-bottom:20px;"class="centre-nav"
-      onclick="location.href='page3.html'">audio visual</button2>
-      <button2 style="color:#fbdef9;margin-bottom:20px;"class="centre-nav"
-        onclick="location.href='page2.html'">about</button2>
 
-    <br/>
-    </center>
-
-    </nav>
     </body>
